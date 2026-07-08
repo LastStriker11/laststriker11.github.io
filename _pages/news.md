@@ -41,7 +41,7 @@ Uncomment the following when anything is available
 </head>
 
 
-<span style="color:#2E86C1">**2025**</span>
+<span style="color:#2E86C1">**2026**</span>
 
 - 3/2026: Our work "Vehicle fleet optimization for opportunistic urban sensing: A context-aware entropy-based approach" (first author: Hui Zhong) was published in *Transportation Research Part C: Emerging Technologies*.
 
