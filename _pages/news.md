@@ -43,6 +43,8 @@ Uncomment the following when anything is available
 
 <span style="color:#2E86C1">**2026**</span>
 
+- 11/2026: Our work "Impact of nationwide public transport fare reductions on intercity commercial bus travel in Germany" (first author: Quanquan Liu) was published in *Journal of Public Transportation*.
+
 - 8/2026: Our work "Hierarchical DTW-based clustering and calibration of heterogeneous travel demand resilience" was published in *Reliability Engineering & System Safety*.
 
 - 7/2026: Our work "Real-Time Blowing-Snow Visibility Detection and Variable Message Sign Coordination for Highway Operations" (first author: Pengbo Li) was published in *IEEE Open Journal of Intelligent Transportation Systems*.
